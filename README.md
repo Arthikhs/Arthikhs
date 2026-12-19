@@ -158,12 +158,59 @@ Solved 100+ problems on LeetCode and HackerRank.
 </p>
 
 <p align="center">
+  <!-- Advanced Backend -->
+  <a href="https://resilience4j.readme.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Resilience4j-d5d5d5?style=for-the-badge&logoColor=0A0209" alt="Resilience4j" />
+  </a>
+  <a href="https://spring.io/projects/spring-cloud" target="_blank">
+    <img src="https://img.shields.io/badge/Spring%20Cloud-d5d5d5?style=for-the-badge&logo=spring&logoColor=0A0209" alt="Spring Cloud" />
+  </a>
+  <a href="https://grpc.io/" target="_blank">
+    <img src="https://img.shields.io/badge/gRPC-d5d5d5?style=for-the-badge&logoColor=0A0209" alt="gRPC" />
+  </a>
+  <a href="https://docs.spring.io/spring-framework/docs/current/reference/html/web.html#websocket" target="_blank">
+    <img src="https://img.shields.io/badge/Spring%20WebSocket-d5d5d5?style=for-the-badge&logo=spring&logoColor=0A0209" alt="Spring WebSocket" />
+  </a>
+  <a href="https://hibernate.org/" target="_blank">
+    <img src="https://img.shields.io/badge/Hibernate-d5d5d5?style=for-the-badge&logo=hibernate&logoColor=0A0209" alt="Hibernate" />
+  </a>
+  <a href="https://cloudinary.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Cloudinary-d5d5d5?style=for-the-badge&logoColor=0A0209" alt="Cloudinary" />
+  </a>
+</p>
+
+<p align="center">
+  <!-- DevOps Extra -->
+  <a href="https://www.jenkins.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Jenkins-d5d5d5?style=for-the-badge&logo=jenkins&logoColor=0A0209" alt="Jenkins" />
+  </a>
+  <a href="https://www.ansible.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Ansible-d5d5d5?style=for-the-badge&logo=ansible&logoColor=0A0209" alt="Ansible" />
+  </a>
+  <a href="https://www.terraform.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Terraform-d5d5d5?style=for-the-badge&logo=terraform&logoColor=0A0209" alt="Terraform" />
+  </a>
+  <a href="https://prometheus.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Prometheus-d5d5d5?style=for-the-badge&logo=prometheus&logoColor=0A0209" alt="Prometheus" />
+  </a>
+  <a href="https://grafana.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Grafana-d5d5d5?style=for-the-badge&logo=grafana&logoColor=0A0209" alt="Grafana" />
+  </a>
+  <a href="https://aws.amazon.com/cloudwatch/" target="_blank">
+    <img src="https://img.shields.io/badge/CloudWatch-d5d5d5?style=for-the-badge&logo=amazoncloudwatch&logoColor=0A0209" alt="CloudWatch" />
+  </a>
+</p>
+
+<p align="center">
   <!-- Testing & Tools -->
   <a href="https://junit.org/junit5/" target="_blank">
     <img src="https://img.shields.io/badge/JUnit-d5d5d5?style=for-the-badge&logo=junit5&logoColor=0A0209" alt="JUnit" />
   </a>
   <a href="https://site.mockito.org/" target="_blank">
     <img src="https://img.shields.io/badge/Mockito-d5d5d5?style=for-the-badge&logoColor=0A0209" alt="Mockito" />
+  </a>
+  <a href="https://www.testcontainers.org/" target="_blank">
+    <img src="https://img.shields.io/badge/Testcontainers-d5d5d5?style=for-the-badge&logo=docker&logoColor=0A0209" alt="Testcontainers" />
   </a>
   <a href="https://maven.apache.org/" target="_blank">
     <img src="https://img.shields.io/badge/Maven-d5d5d5?style=for-the-badge&logo=apachemaven&logoColor=0A0209" alt="Maven" />
@@ -173,6 +220,47 @@ Solved 100+ problems on LeetCode and HackerRank.
   </a>
   <a href="https://www.postman.com/" target="_blank">
     <img src="https://img.shields.io/badge/Postman-d5d5d5?style=for-the-badge&logo=postman&logoColor=0A0209" alt="Postman" />
+  </a>
+</p>
+
+<p align="center">
+  <!-- Advanced Backend -->
+  <a href="https://resilience4j.readme.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Resilience4j-d5d5d5?style=for-the-badge&logoColor=0A0209" alt="Resilience4j" />
+  </a>
+  <a href="https://spring.io/projects/spring-cloud" target="_blank">
+    <img src="https://img.shields.io/badge/Spring%20Cloud-d5d5d5?style=for-the-badge&logo=spring&logoColor=0A0209" alt="Spring Cloud" />
+  </a>
+  <a href="https://grpc.io/" target="_blank">
+    <img src="https://img.shields.io/badge/gRPC-d5d5d5?style=for-the-badge&logoColor=0A0209" alt="gRPC" />
+  </a>
+  <a href="https://docs.spring.io/spring-framework/docs/current/reference/html/web.html#websocket" target="_blank">
+    <img src="https://img.shields.io/badge/Spring%20WebSocket-d5d5d5?style=for-the-badge&logo=spring&logoColor=0A0209" alt="Spring WebSocket" />
+  </a>
+  <a href="https://cloudinary.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Cloudinary-d5d5d5?style=for-the-badge&logoColor=0A0209" alt="Cloudinary" />
+  </a>
+</p>
+
+<p align="center">
+  <!-- DevOps Extra -->
+  <a href="https://www.jenkins.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Jenkins-d5d5d5?style=for-the-badge&logo=jenkins&logoColor=0A0209" alt="Jenkins" />
+  </a>
+  <a href="https://www.ansible.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Ansible-d5d5d5?style=for-the-badge&logo=ansible&logoColor=0A0209" alt="Ansible" />
+  </a>
+  <a href="https://www.terraform.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Terraform-d5d5d5?style=for-the-badge&logo=terraform&logoColor=0A0209" alt="Terraform" />
+  </a>
+  <a href="https://prometheus.io/" target="_blank">
+    <img src="https://img.shields.io/badge/Prometheus-d5d5d5?style=for-the-badge&logo=prometheus&logoColor=0A0209" alt="Prometheus" />
+  </a>
+  <a href="https://grafana.com/" target="_blank">
+    <img src="https://img.shields.io/badge/Grafana-d5d5d5?style=for-the-badge&logo=grafana&logoColor=0A0209" alt="Grafana" />
+  </a>
+  <a href="https://aws.amazon.com/cloudwatch/" target="_blank">
+    <img src="https://img.shields.io/badge/CloudWatch-d5d5d5?style=for-the-badge&logo=amazoncloudwatch&logoColor=0A0209" alt="CloudWatch" />
   </a>
 </p>
 
