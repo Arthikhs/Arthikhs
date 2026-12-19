@@ -343,6 +343,14 @@ Full pipeline automation with real-time monitoring and alerting.
 <!--- -- Footer ------------------------------------------------------------------------------------------------------------------------------------------------ -->
 <!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
 <p align="center">
+<img src="https://raw.githubusercontent.com/Arthikhs/Arthikhs/output/snake.svg" alt="Snake animation" />
+</p>
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/Arthikhs/Arthikhs/output/snake.svg" alt="Snake animation" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?color=CCCCCC&size=28&center=true&vCenter=true&height=60&width=1000&lines=✨+Thank+You+For+Visiting+My+Profile+—+See+You+Next+Time+✨">
 </p>
 
