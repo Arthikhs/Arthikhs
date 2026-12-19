@@ -23,7 +23,9 @@ Building secure, scalable applications with Spring Security, JWT, Apache Kafka, 
 Deploying on AWS (EC2, RDS, S3) with Docker and Kubernetes.
 
 🧠 Practicing DSA and competitive programming.
-Solved 100+ problems on LeetCode and HackerRank.
+Solved 100+ problems on LeetCode.
+
+🎓 BE in Electronics and Communication — Don Bosco Institute of Technology, Bengaluru (2022–2026).
 
 🚀 Motivated to build distributed systems, microservices, and cloud-native applications.
 
