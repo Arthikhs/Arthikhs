@@ -36,6 +36,7 @@ Solved 100+ problems on LeetCode and HackerRank.
 <a href="https://www.linkedin.com/in/arthik-h-s-31b2a4318/"><img src="https://img.shields.io/badge/LinkedIn-d5d5d5?style=for-the-badge&logo=linkedin&logoColor=0A0209" alt="LinkedIn" /></a>
 <a href="mailto:arthikgowda2027@gmail.com"><img src="https://img.shields.io/badge/Gmail-d5d5d5?style=for-the-badge&logo=gmail&logoColor=0A0209" alt="Gmail" /></a>
 <a href="https://leetcode.com/u/Arthik9113931840/"><img src="https://img.shields.io/badge/LeetCode-d5d5d5?style=for-the-badge&logo=leetcode&logoColor=0A0209" alt="LeetCode" /></a>
+<a href="https://github.com/Arthikhs"><img src="https://img.shields.io/badge/GitHub-d5d5d5?style=for-the-badge&logo=github&logoColor=0A0209" alt="GitHub" /></a>
 <a href="https://arthikportfolioapp2026.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-d5d5d5?style=for-the-badge&logo=Portfolio&logoColor=0A0209" alt="Portfolio" /></a>
 </div>
 
