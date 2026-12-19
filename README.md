@@ -177,6 +177,12 @@ Solved 100+ problems on LeetCode and HackerRank.
   <a href="https://cloudinary.com/" target="_blank">
     <img src="https://img.shields.io/badge/Cloudinary-d5d5d5?style=for-the-badge&logoColor=0A0209" alt="Cloudinary" />
   </a>
+  <a href="https://jwt.io/" target="_blank">
+    <img src="https://img.shields.io/badge/JWT-d5d5d5?style=for-the-badge&logo=jsonwebtokens&logoColor=0A0209" alt="JWT" />
+  </a>
+  <a href="https://spring.io/projects/spring-data-jpa" target="_blank">
+    <img src="https://img.shields.io/badge/Spring%20Data%20JPA-d5d5d5?style=for-the-badge&logo=spring&logoColor=0A0209" alt="Spring Data JPA" />
+  </a>
 </p>
 
 <p align="center">
@@ -198,6 +204,41 @@ Solved 100+ problems on LeetCode and HackerRank.
   </a>
   <a href="https://aws.amazon.com/cloudwatch/" target="_blank">
     <img src="https://img.shields.io/badge/CloudWatch-d5d5d5?style=for-the-badge&logo=amazoncloudwatch&logoColor=0A0209" alt="CloudWatch" />
+  </a>
+  <a href="https://aws.amazon.com/iam/" target="_blank">
+    <img src="https://img.shields.io/badge/IAM-d5d5d5?style=for-the-badge&logo=amazonaws&logoColor=0A0209" alt="IAM" />
+  </a>
+  <a href="https://aws.amazon.com/vpc/" target="_blank">
+    <img src="https://img.shields.io/badge/VPC-d5d5d5?style=for-the-badge&logo=amazonaws&logoColor=0A0209" alt="VPC" />
+  </a>
+</p>
+
+<p align="center">
+  <!-- Core CS -->
+  <a href="https://en.wikipedia.org/wiki/Object-oriented_programming" target="_blank">
+    <img src="https://img.shields.io/badge/OOP-d5d5d5?style=for-the-badge&logoColor=0A0209" alt="OOP" />
+  </a>
+  <a href="https://en.wikipedia.org/wiki/Data_structure" target="_blank">
+    <img src="https://img.shields.io/badge/DSA-d5d5d5?style=for-the-badge&logoColor=0A0209" alt="DSA" />
+  </a>
+  <a href="https://en.wikipedia.org/wiki/Database" target="_blank">
+    <img src="https://img.shields.io/badge/DBMS-d5d5d5?style=for-the-badge&logoColor=0A0209" alt="DBMS" />
+  </a>
+  <a href="https://en.wikipedia.org/wiki/Operating_system" target="_blank">
+    <img src="https://img.shields.io/badge/Operating%20Systems-d5d5d5?style=for-the-badge&logoColor=0A0209" alt="Operating Systems" />
+  </a>
+  <a href="https://en.wikipedia.org/wiki/Systems_design" target="_blank">
+    <img src="https://img.shields.io/badge/System%20Design-d5d5d5?style=for-the-badge&logoColor=0A0209" alt="System Design" />
+  </a>
+</p>
+
+<p align="center">
+  <!-- Scripting -->
+  <a href="https://www.gnu.org/software/bash/" target="_blank">
+    <img src="https://img.shields.io/badge/Bash%2FShell-d5d5d5?style=for-the-badge&logo=gnubash&logoColor=0A0209" alt="Bash/Shell" />
+  </a>
+  <a href="https://www.python.org/" target="_blank">
+    <img src="https://img.shields.io/badge/Python-d5d5d5?style=for-the-badge&logo=python&logoColor=0A0209" alt="Python" />
   </a>
 </p>
 
