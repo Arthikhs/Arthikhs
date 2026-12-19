@@ -2,7 +2,7 @@
 <!--- -- Introduction ------------------------------------------------------------------------------------------------------------------------------------------ -->
 <!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=48&duration=1800&pause=900&center=true&vCenter=true&width=1150&height=100&color=E0E0E0&gradient=E0E0E0,C0C0C0,8A8A8A,5A5A5A&lines=Arthik+H+S;Java+Backend+Developer;Spring+Boot+%7C+Microservices+%7C+React.js;AWS+%7C+Docker+%7C+Kubernetes+%7C+Kafka;" alt="Typing SVG">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=48&duration=1800&pause=900&center=true&vCenter=true&width=1150&height=100&color=E0E0E0&gradient=E0E0E0,C0C0C0,8A8A8A,5A5A5A&lines=Arthik+H+S;Java+Backend+Developer;Cloud+%26+DevOps+Engineer;Spring+Boot+%7C+AWS+%7C+Kubernetes+%7C+Kafka;Microservices+%7C+Docker+%7C+Terraform;" alt="Typing SVG">
 </div>
 
 <hr style="border: 0; height: 2px; background: linear-gradient(to right, #7F7F7F, #C0C0C0, #7F7F7F);">
@@ -14,20 +14,22 @@
 
 ### <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="20px" height="20px" /> Hi, I'm Arthik H S,
 
-Software Engineer based in Bengaluru, India.
+Java Backend Developer & Cloud Engineer based in Bengaluru, India.
 
-☕ Java Backend Developer with expertise in Spring Boot, Microservices, and REST APIs.
-Building secure, scalable applications with Spring Security, JWT, Apache Kafka, and Redis.
+☕ Backend — Spring Boot, Microservices, Spring Security, JWT, Apache Kafka, Redis, REST APIs.
+Building secure, scalable, production-grade distributed systems.
 
-🌐 Experienced with React.js for frontend and PostgreSQL, MySQL for databases.
-Deploying on AWS (EC2, RDS, S3) with Docker and Kubernetes.
+☁️ Cloud & DevOps — AWS (EC2, RDS, S3, IAM, VPC), Docker, Kubernetes, Terraform, Ansible.
+Deploying and automating cloud-native infrastructure end-to-end.
 
-🧠 Practicing DSA and competitive programming.
-Solved 100+ problems on LeetCode.
+🔧 CI/CD & Observability — Jenkins, GitHub Actions, Prometheus, Grafana, AWS CloudWatch.
+Full pipeline automation with real-time monitoring and alerting.
 
-🎓 BE in Electronics and Communication — Don Bosco Institute of Technology, Bengaluru (2022–2026).
+🌐 Frontend — React.js | Databases — PostgreSQL, MySQL, Redis.
 
-🚀 Motivated to build distributed systems, microservices, and cloud-native applications.
+🎓 BE in Electronics and Communication — Don Bosco Institute of Technology, Bengaluru (2022–2026) | CGPA: 8.24/10.
+
+🚀 Passionate about Backend Engineering, Cloud Infrastructure, and DevOps Automation.
 
 <hr style="border: 0; height: 2px; background: linear-gradient(to right, #7F7F7F, #C0C0C0, #7F7F7F);">
 
