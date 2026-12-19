@@ -182,98 +182,26 @@ Solved 100+ problems on LeetCode and HackerRank.
 <!--- -- Projects ---------------------------------------------------------------------------------------------------------------------------------------------- -->
 <!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
 <table align="center">
-  <thead>
-    <tr>
-      <th><span style="color:#C0C0C0; font-size:16px;">🚀 Project Name</span></th>
-      <th><span style="color:#C0C0C0; font-size:16px;">📌 Description</span></th>
-      <th><span style="color:#C0C0C0; font-size:16px;">🛠️ Tech Stack</span></th>
-    </tr>
-  </thead>
-  <tbody>
-
-    <!-- Project 1 -->
-    <tr>
-      <td>
-        <a href="https://github.com/Arthikhs/NexaHire-">
-          <span style="color:#D8D8D8; font-weight:700; text-shadow:0 0 4px #444;">
-            NexaHire
-          </span>
-        </a>
-        <br/><small style="color:#A8A8A8;">AI-Powered Distributed Recruitment Platform</small>
-      </td>
-      <td style="color:#A8A8A8;">
-        Distributed recruitment platform using 12 microservices with Apache Kafka event-driven architecture. Features AI-powered resume ATS analysis, career recommendations, mock interviews via Google Gemini 1.5 Flash, real-time messaging via WebSocket, Redis caching, and Cloudinary file storage.
-      </td>
-      <td>
-        <img src="https://img.shields.io/badge/Node.js-D5D5D5?style=for-the-badge&logo=nodedotjs&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Express.js-D5D5D5?style=for-the-badge&logo=express&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/TypeScript-D5D5D5?style=for-the-badge&logo=typescript&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Apache%20Kafka-D5D5D5?style=for-the-badge&logo=apachekafka&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-D5D5D5?style=for-the-badge&logo=postgresql&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Redis-D5D5D5?style=for-the-badge&logo=redis&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Gemini%20AI-D5D5D5?style=for-the-badge&logo=googlegemini&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/WebSocket-D5D5D5?style=for-the-badge&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Cloudinary-D5D5D5?style=for-the-badge&logoColor=0A0209"/>
-      </td>
-    </tr>
-
-    <!-- Project 3 -->
-    <tr>
-      <td>
-        <a href="https://github.com/Arthikhs/AWS-Three-Tier-DevOps-Automation">
-          <span style="color:#D8D8D8; font-weight:700; text-shadow:0 0 4px #444;">
-            AWS Three-Tier DevOps Automation
-          </span>
-        </a>
-        <br/><small style="color:#A8A8A8;">Production-Ready AWS Deployment</small>
-      </td>
-      <td style="color:#A8A8A8;">
-        Production-grade Task Manager app demonstrating end-to-end DevOps on AWS. Features a React frontend on S3/CloudFront, Spring Boot backend on EKS, and PostgreSQL on RDS — all provisioned with Terraform. Includes GitHub Actions CI/CD, Docker multi-stage builds, Kubernetes HPA, Prometheus + Grafana monitoring, Trivy security scanning, and full VPC isolation with least-privilege IAM.
-      </td>
-      <td>
-        <img src="https://img.shields.io/badge/Spring%20Boot-D5D5D5?style=for-the-badge&logo=springboot&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/React.js-D5D5D5?style=for-the-badge&logo=react&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-D5D5D5?style=for-the-badge&logo=postgresql&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Redis-D5D5D5?style=for-the-badge&logo=redis&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Docker-D5D5D5?style=for-the-badge&logo=docker&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Kubernetes-D5D5D5?style=for-the-badge&logo=kubernetes&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Terraform-D5D5D5?style=for-the-badge&logo=terraform&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/GitHub%20Actions-D5D5D5?style=for-the-badge&logo=githubactions&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/AWS_EC2-D5D5D5?style=for-the-badge&logo=amazonec2&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/AWS_S3-D5D5D5?style=for-the-badge&logo=amazons3&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/AWS_RDS-D5D5D5?style=for-the-badge&logo=amazonrds&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Prometheus-D5D5D5?style=for-the-badge&logo=prometheus&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Grafana-D5D5D5?style=for-the-badge&logo=grafana&logoColor=0A0209"/>
-      </td>
-    </tr>
-
-    <!-- Project 2 -->
-    <tr>
-      <td>
-        <a href="https://github.com/Arthikhs/GlobalUnion-Pay">
-          <span style="color:#D8D8D8; font-weight:700; text-shadow:0 0 4px #444;">
-            GlobalUnion Pay
-          </span>
-        </a>
-        <br/><small style="color:#A8A8A8;">Digital Banking Ecosystem</small>
-      </td>
-      <td style="color:#A8A8A8;">
-        Digital Banking Ecosystem with ATM Simulation, Bank Portal, and UPI Payment Platform using 10 Spring Boot microservices. Features Spring Security, JWT, RBAC, real-time payment processing via WebSocket and Kafka, Redis caching, Resilience4j circuit breakers, Docker, Kubernetes, and GitHub Actions CI/CD.
-      </td>
-      <td>
-        <img src="https://img.shields.io/badge/Spring%20Boot-D5D5D5?style=for-the-badge&logo=springboot&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Spring%20Security-D5D5D5?style=for-the-badge&logo=springsecurity&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Apache%20Kafka-D5D5D5?style=for-the-badge&logo=apachekafka&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Redis-D5D5D5?style=for-the-badge&logo=redis&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-D5D5D5?style=for-the-badge&logo=postgresql&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Docker-D5D5D5?style=for-the-badge&logo=docker&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Kubernetes-D5D5D5?style=for-the-badge&logo=kubernetes&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/GitHub%20Actions-D5D5D5?style=for-the-badge&logo=githubactions&logoColor=0A0209"/>
-        <img src="https://img.shields.io/badge/Resilience4j-D5D5D5?style=for-the-badge&logoColor=0A0209"/>
-      </td>
-    </tr>
-
-  </tbody>
+<tr>
+<th>🚀 Project Name</th>
+<th>📌 Description</th>
+<th>🛠️ Tech Stack</th>
+</tr>
+<tr>
+<td><a href="https://github.com/Arthikhs/NexaHire-"><b>NexaHire</b></a><br/><sub>AI-Powered Distributed Recruitment Platform</sub></td>
+<td>Distributed recruitment platform using 12 microservices with Apache Kafka event-driven architecture. Features AI-powered resume ATS analysis, career recommendations, mock interviews via Google Gemini 1.5 Flash, real-time messaging via WebSocket, Redis caching, and Cloudinary file storage.</td>
+<td><img src="https://img.shields.io/badge/Node.js-D5D5D5?style=for-the-badge&logo=nodedotjs&logoColor=0A0209"/> <img src="https://img.shields.io/badge/TypeScript-D5D5D5?style=for-the-badge&logo=typescript&logoColor=0A0209"/> <img src="https://img.shields.io/badge/Kafka-D5D5D5?style=for-the-badge&logo=apachekafka&logoColor=0A0209"/> <img src="https://img.shields.io/badge/PostgreSQL-D5D5D5?style=for-the-badge&logo=postgresql&logoColor=0A0209"/> <img src="https://img.shields.io/badge/Redis-D5D5D5?style=for-the-badge&logo=redis&logoColor=0A0209"/> <img src="https://img.shields.io/badge/Gemini%20AI-D5D5D5?style=for-the-badge&logo=googlegemini&logoColor=0A0209"/></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arthikhs/GlobalUnion-Pay"><b>GlobalUnion Pay</b></a><br/><sub>Digital Banking Ecosystem</sub></td>
+<td>Digital Banking Ecosystem with ATM Simulation, Bank Portal, and UPI Payment Platform using 10 Spring Boot microservices. Features Spring Security, JWT, RBAC, real-time payment processing via WebSocket and Kafka, Redis caching, Resilience4j circuit breakers, Docker, Kubernetes, and GitHub Actions CI/CD.</td>
+<td><img src="https://img.shields.io/badge/Spring%20Boot-D5D5D5?style=for-the-badge&logo=springboot&logoColor=0A0209"/> <img src="https://img.shields.io/badge/Kafka-D5D5D5?style=for-the-badge&logo=apachekafka&logoColor=0A0209"/> <img src="https://img.shields.io/badge/Redis-D5D5D5?style=for-the-badge&logo=redis&logoColor=0A0209"/> <img src="https://img.shields.io/badge/Docker-D5D5D5?style=for-the-badge&logo=docker&logoColor=0A0209"/> <img src="https://img.shields.io/badge/Kubernetes-D5D5D5?style=for-the-badge&logo=kubernetes&logoColor=0A0209"/> <img src="https://img.shields.io/badge/GitHub%20Actions-D5D5D5?style=for-the-badge&logo=githubactions&logoColor=0A0209"/></td>
+</tr>
+<tr>
+<td><a href="https://github.com/Arthikhs/AWS-Three-Tier-DevOps-Automation"><b>AWS Three-Tier DevOps</b></a><br/><sub>Production-Ready AWS Deployment</sub></td>
+<td>Production-grade Task Manager app on AWS with React frontend on S3/CloudFront, Spring Boot backend on EKS, PostgreSQL on RDS — provisioned with Terraform. Includes GitHub Actions CI/CD, Docker multi-stage builds, Kubernetes HPA, Prometheus + Grafana monitoring, and Trivy security scanning.</td>
+<td><img src="https://img.shields.io/badge/Spring%20Boot-D5D5D5?style=for-the-badge&logo=springboot&logoColor=0A0209"/> <img src="https://img.shields.io/badge/Terraform-D5D5D5?style=for-the-badge&logo=terraform&logoColor=0A0209"/> <img src="https://img.shields.io/badge/Kubernetes-D5D5D5?style=for-the-badge&logo=kubernetes&logoColor=0A0209"/> <img src="https://img.shields.io/badge/AWS-D5D5D5?style=for-the-badge&logo=amazonaws&logoColor=0A0209"/> <img src="https://img.shields.io/badge/Prometheus-D5D5D5?style=for-the-badge&logo=prometheus&logoColor=0A0209"/> <img src="https://img.shields.io/badge/Grafana-D5D5D5?style=for-the-badge&logo=grafana&logoColor=0A0209"/></td>
+</tr>
 </table>
 
 <hr style="border: 0; height: 4px; background: linear-gradient(90deg, #B8B8B8, #E0E0E0, #B8B8B8); border-radius: 2px;">
@@ -285,22 +213,18 @@ Solved 100+ problems on LeetCode and HackerRank.
 ## 🏆 Certifications
 
 <table align="center">
-  <thead>
-    <tr>
-      <th><span style="color:#C0C0C0; font-size:16px;">🎓 Certification</span></th>
-      <th><span style="color:#C0C0C0; font-size:16px;">🏢 Issuer</span></th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td style="color:#D8D8D8;">IBM Java Developer Professional</td>
-      <td style="color:#A8A8A8;">IBM</td>
-    </tr>
-    <tr>
-      <td style="color:#D8D8D8;">Microsoft Back-End Developer Professional</td>
-      <td style="color:#A8A8A8;">Microsoft</td>
-    </tr>
-  </tbody>
+<tr>
+<th>🎓 Certification</th>
+<th>🏢 Issuer</th>
+</tr>
+<tr>
+<td>IBM Java Developer Professional</td>
+<td>IBM</td>
+</tr>
+<tr>
+<td>Microsoft Back-End Developer Professional</td>
+<td>Microsoft</td>
+</tr>
 </table>
 
 <hr style="border: 0; height: 4px; background: linear-gradient(90deg, #B8B8B8, #E0E0E0, #B8B8B8); border-radius: 2px;">
