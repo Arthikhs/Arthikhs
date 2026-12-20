@@ -17,7 +17,7 @@ jobs:
         with:
           github_user_name: Arthikhs
           outputs: |
-            dist/snake.svg?color_snake=green
+            dist/snake.svg?color_snake=%2300ff00&color_dots=%23006400,%2300ff00,%2332cd32,%2390ee90,%23228b22
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
