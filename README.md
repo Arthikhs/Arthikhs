@@ -343,7 +343,7 @@ Full pipeline automation with real-time monitoring and alerting.
 <!--- -- Footer ------------------------------------------------------------------------------------------------------------------------------------------------ -->
 <!--- ------------------------------------------------------------------------------------------------------------------------------------------------------ -->
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arthikhs&bg_color=ffffff&color=00cc00&line=00cc00&point=006400&area=true&hide_border=true" alt="Snake animation" />
+<img src="https://raw.githubusercontent.com/Arthikhs/Arthikhs/output/snake.svg" alt="Snake animation" />
 </p>
 
 <p align="center">
