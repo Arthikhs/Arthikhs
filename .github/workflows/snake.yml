@@ -22,12 +22,11 @@ jobs:
           outputs: dist/snake.svg?palette=github-dark&color_snake=green
 
       - name: Push to output branch
-        run: |
-          cd dist
-          git init
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git checkout -b output
-          git add snake.svg
-          git commit -m "update snake"
-          git push -f https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/Arthikhs/Arthikhs.git output
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: output
+          publish_dir: dist
+          force_orphan: true
+          user_name: github-actions[bot]
+          user_email: github-actions[bot]@users.noreply.github.com
